@@ -1,0 +1,6 @@
+{
+  "archetype": "code_engine",
+  "folder_name": "services",
+  "ignore_dirs": [".git", "__pycache__", ".pytest_cache", "node_modules", "third_party"],
+  "readonly_paths": ["third_party", "legacy"]
+}

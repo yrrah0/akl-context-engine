@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "akl-context-engine": {
+      "command": "akl-mcp",
+      "args": []
+    }
+  }
+}

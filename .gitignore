@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Subengine ephemeral local caches, WAL journals & lockfiles (never commit)
+.subengine_cache.sqlite*
+.subengine_journal.json
+.subengine_journal.json.tmp
+.subengine.lock
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
